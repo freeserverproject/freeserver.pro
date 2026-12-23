@@ -1,34 +1,34 @@
 <script lang="ts" setup>
-import { reactive } from 'vue';
-import { ParticlesComponent as VParticle } from 'particles.vue3';
+import { reactive } from "vue";
+import { ParticlesComponent as VParticle } from "particles.vue3";
 
 const particles = reactive({
   number: {
-    value: 200
+    value: 200,
   },
   shape: {
-    type: 'circle',
+    type: "circle",
   },
   move: {
     enable: true,
-    direction: 'bottom',
-    outMode: 'out',
+    direction: "bottom",
+    outMode: "out",
     random: false,
     speed: 6,
-    straight: false
+    straight: false,
   },
   size: {
     random: true,
-    value: 6
-  }
+    value: 6,
+  },
 });
 </script>
 <template>
   <div id="fall-snow">
-    <v-particle 
+    <v-particle
       id="fall-snow"
       :options="{
-        particles
+        particles,
       }"
     />
   </div>
