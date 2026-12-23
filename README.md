@@ -1,22 +1,25 @@
 # official-site
+
 FREESERVERの公式サイトになる予定です
 
-Pushすると自動でビルドされCloudflare Pagesで公開されます。
+master への push で GitHub Actions がビルドし、GitHub Pages に公開します。
 
-### デバッグ
+## 開発
 
-#### Recommended VS Code extension
-[Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar)
+Node.js 24 と pnpm 12.9.0 を使用します。
 
-#### Requirements
-- `Node.js` 16 or higher
-- `pnpm` 7 or higher
-
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
 ```
-npm run serve
-```
+
+本番用のビルドは `pnpm build`、生成した dist の確認は `pnpm preview` で行います。
+Vite+ CLI をインストール済みの場合は `vp install`、`vp dev`、`vp build`、`vp preview` も使えます。
+
+推奨の VS Code 拡張は [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.volar) です。
 
 ## 担当
+
 Design: Alpha9n, tererun, tsutoringo
 
 Coding: tsutoringo and Contributors
