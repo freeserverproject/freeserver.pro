@@ -6,10 +6,11 @@ master への push で GitHub Actions がビルドし、GitHub Pages に公開�
 
 ## 開発
 
-Node.js 24 と pnpm 12.9.0 を使用します。
+Node.js 24.24.0 と pnpm 12.9.0 を使用します。
 
 ```sh
 pnpm install --frozen-lockfile
+pnpm run check
 pnpm dev
 ```
 
