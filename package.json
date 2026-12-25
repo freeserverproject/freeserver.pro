@@ -2,21 +2,26 @@
   "name": "official-site",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "vite --host",
-    "build": "vite build",
-    "preview": "vite preview"
+    "check": "vp check --no-fmt && vue-tsc --noEmit",
+    "typecheck": "vue-tsc --noEmit",
+    "dev": "vp dev --host",
+    "build": "vp build",
+    "preview": "vp preview"
   },
   "dependencies": {
     "particles.vue3": "^2.12.0",
-    "vue": "^3.2.31",
-    "vue-router": "^4.0.0-0"
+    "vue": "3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^2.2.0",
-    "sass": "^1.49.9",
-    "typescript": "^4.5.4",
-    "vite": "^2.8.0",
-    "vue-tsc": "^3.0.1"
-  }
+    "@vitejs/plugin-vue": "^6.0.0",
+    "sass": "^1.109.0",
+    "typescript": "^6.0.3",
+    "vite": "catalog:",
+    "vite-plus": "catalog:",
+    "vue-tsc": "~3.4.4"
+  },
+  "packageManager": "pnpm@12.9.0"
 }
